@@ -1,0 +1,70 @@
+[workspace]
+members = ["core", "media"]
+resolver = "3"
+
+[workspace.package]
+version = "1.0.0-rc.5"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+license = "GPL-3.0-or-later"
+repository = "https://github.com/ogen-technologies/GenVirtual-DJ"
+
+[workspace.dependencies]
+gv-core = { path = "core" }
+gv-media = { path = "media" }
+hound = "3.5.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rtrb = "0.3.5"
+tempfile = "3.27"
+libloading = "0.8.9"
+anyhow = "1.0"
+
+[package]
+name = "genvirtual-dj"
+readme = "README.md"
+description = "DJ software for Linux with two decks, beat sync, headphone preview and WAV recording"
+keywords = ["dj", "mixing", "audio", "midi", "linux"]
+categories = ["multimedia::audio"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = []
+ui-test = ["desktop", "gv-media/ui-test"]
+desktop = ["dep:cxx", "dep:cxx-qt", "dep:cxx-qt-lib", "dep:cxx-qt-build"]
+
+[dependencies]
+gv-core.workspace = true
+gv-media.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+hound.workspace = true
+rtrb.workspace = true
+libloading.workspace = true
+libc = "0.2"
+sha2 = "0.10"
+anyhow.workspace = true
+tempfile.workspace = true
+cxx = {version = "1", optional = true}
+cxx-qt = {version = "0.10", optional = true}
+cxx-qt-lib = {version = "0.10", optional = true, features = ["qt_full"]}
+
+[build-dependencies]
+cxx-qt-build = {version = "0.10", optional = true}
+
+
+[profile.dev]
+incremental = false
+debug = 0
+
+[profile.release]
+strip = "debuginfo"
+
+[profile.release.package.cxx-qt-lib]
+opt-level = 1

@@ -1,0 +1,37 @@
+{
+  "backend": "simulation",
+  "firstSignal": [
+    0,
+    null,
+    null,
+    24000
+  ],
+  "frames": 384000,
+  "headphones": [
+    3,
+    4
+  ],
+  "launchFrame": 24000,
+  "loop4Engine": 96000,
+  "loop4SourceB": 90000,
+  "master": [
+    1,
+    2
+  ],
+  "offsetInBlock": 64,
+  "peaks": [
+    0.03125,
+    0.0,
+    0.0,
+    0.03125
+  ],
+  "quantum": 128,
+  "requestedFrame": 23940,
+  "sampleRate": 48000,
+  "schema": 1,
+  "speedB": 0.9375,
+  "underruns": [
+    0,
+    0
+  ]
+}

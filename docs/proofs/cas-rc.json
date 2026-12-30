@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "sampleRate": 48000,
+  "quantum": 128,
+  "mode": "master_and_pfl",
+  "master": [
+    1,
+    2
+  ],
+  "headphones": [
+    3,
+    4
+  ],
+  "reference": "A",
+  "decks": [
+    {
+      "id": "A",
+      "path": "deck-a.wav",
+      "rate": 48000,
+      "bpm": 120,
+      "firstBeat": 0,
+      "v": 1,
+      "volume": 1,
+      "pfl": false
+    },
+    {
+      "id": "B",
+      "path": "deck-b.wav",
+      "rate": 48000,
+      "bpm": 128,
+      "firstBeat": 0,
+      "v": 1,
+      "volume": 1,
+      "pfl": true
+    }
+  ],
+  "crossfader": 0,
+  "request": {
+    "action": "sync_and_launch",
+    "deck": "B",
+    "requestedFrame": 23940,
+    "blockStart": 23936
+  },
+  "expected": {
+    "launchFrame": 24000,
+    "offsetInBlock": 64,
+    "speedB": 0.9375,
+    "loop4SourceB": 90000,
+    "loop4Engine": 96000,
+    "masterContains": [
+      "A"
+    ],
+    "cueContains": [
+      "B"
+    ]
+  }
+}

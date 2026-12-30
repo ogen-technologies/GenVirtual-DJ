@@ -1,0 +1,60 @@
+name: Vérifications Ubuntu
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ubuntu:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    env:
+      CARGO_BUILD_JOBS: "2"
+      QMAKE: /usr/bin/qmake6
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Contrôler les sources, les licences et la documentation
+        run: |
+          python3 tools/check-project.py
+          python3 tools/test_stage.py
+          python3 tools/package-source.py --revision 1
+      - name: Préparer Qt et les codecs sur la machine temporaire
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends build-essential pkg-config lld \
+            qt6-declarative-dev qt6-qpa-plugins qt6-svg-plugins fonts-ubuntu ffmpeg librubberband3 \
+            dpkg-dev binutils desktop-file-utils appstream tzdata xz-utils hicolor-icon-theme \
+            python3-gi python3-gi-cairo gir1.2-gtk-3.0 gir1.2-rsvg-2.0
+      - name: Préparer la chaîne Rust du dépôt
+        run: |
+          rustup show active-toolchain
+          cargo fetch --locked --target x86_64-unknown-linux-gnu
+          echo "CARGO_NET_OFFLINE=true" >> "$GITHUB_ENV"
+      - name: Contrôler Rust et Qt Quick
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --locked --workspace --all-targets --all-features -- -D warnings
+          cargo test --locked --workspace --features ui-test -- --test-threads=1
+          /usr/lib/qt6/bin/qmllint -I target/cxxqt/qml_modules ui/*.qml
+      - name: Vérifier les codecs sur des fichiers synthétiques
+        run: cargo test --locked -p gv-media -- --ignored --test-threads=1
+      - name: Construire et vérifier le paquet Ubuntu sans installation
+        run: |
+          tools/package-deb.sh --build --revision 1
+          apt-get --simulate install ./dist/*.deb
+          /usr/bin/python3 -B tools/check-ubuntu.py --revision 1
+          python3 tools/package-diagnostics.py --revision 1
+          # Le constructeur refuse de remplacer un paquet différent de même nom.
+          tools/package-deb.sh --build --revision 1
+          python3 tools/check-release.py --local-build --revision 1

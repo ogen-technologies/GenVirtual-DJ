@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>GenVirtual DJ</title>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2=".92" y2="1">
+      <stop stop-color="#213448"/>
+      <stop offset="1" stop-color="#0b1321"/>
+    </linearGradient>
+    <linearGradient id="groove" x1=".2" y1="0" x2=".72" y2="1">
+      <stop stop-color="#6afad9"/>
+      <stop offset=".44" stop-color="#32dccc"/>
+      <stop offset="1" stop-color="#46acff"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="31" fill="url(#plate)" stroke="#384959" stroke-width="1.25"/>
+  <g id="vinyl">
+    <path fill="url(#groove)" d="M85.45 22.12A48 48 0 1 0 110 64H83L73.48 81H86.72A30 30 0 1 1 76.66 37.82Z"/>
+    <path fill="#edf7ff" d="M96 21H116L97 55H77Z"/>
+    <path fill="#f9be5e" fill-rule="evenodd" d="M50.5 64a11.5 11.5 0 1 0 23 0a11.5 11.5 0 1 0-23 0M58 64a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Application
+Name=GenVirtual DJ
+GenericName=DJ mixer
+GenericName[fr]=Console de mixage DJ
+Comment=Mix two tracks, preview the next one and record your set
+Comment[fr]=Mixez deux morceaux, préparez le suivant au casque et enregistrez votre mix
+Exec=genvirtual-dj
+TryExec=genvirtual-dj
+Icon=io.github.ogen_technologies.genvirtualdj
+StartupWMClass=io.github.ogen_technologies.genvirtualdj
+Terminal=false
+StartupNotify=true
+Categories=AudioVideo;Audio;Mixer;
+Keywords=DJ;mix;audio;music;headphones;decks;BPM;recording;MIDI;
+Keywords[fr]=DJ;mix;mixage;audio;musique;casque;platines;BPM;enregistrement;MIDI;
+Actions=Demo;Diagnostic;
+
+[Desktop Action Demo]
+Name=Try two practice tracks
+Name[fr]=Essayer avec deux morceaux
+Exec=genvirtual-dj --demo
+
+[Desktop Action Diagnostic]
+Name=Check audio outputs
+Name[fr]=Vérifier les sorties audio
+Exec=genvirtual-dj --diagnostic

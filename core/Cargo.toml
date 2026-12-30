@@ -1,0 +1,9 @@
+[package]
+name = "gv-core"
+description = "Real-time mixing and transport for GenVirtual DJ"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true

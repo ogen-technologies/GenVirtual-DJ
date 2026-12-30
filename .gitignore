@@ -1,0 +1,43 @@
+# Compilation et livraison locales
+/target/
+/dist/
+/.local/
+/.qmlls.ini
+__pycache__/
+*.py[cod]
+*.user
+/.idea/
+/.vscode/
+.DS_Store
+
+# Identifiants, clés et configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/.cargo/credentials*
+
+# Médias, sauvegardes et mesures personnelles
+*.[Ww][Aa][Vv]
+*.[Mm][Pp]3
+*.[Ff][Ll][Aa][Cc]
+*.wav.segments
+*.m3u
+*.m3u8
+*.gvdj
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+/essai/
+/controle/
+/mesures-scene/
+/gvdj-test-*/
+/*.csv
+/*.json
+/*.log

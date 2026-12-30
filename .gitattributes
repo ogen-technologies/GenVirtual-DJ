@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+Cargo.lock linguist-generated=true
+docs/proofs/** linguist-generated=true

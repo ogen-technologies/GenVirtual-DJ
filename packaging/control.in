@@ -1,0 +1,16 @@
+Package: genvirtual-dj
+Version: @VERSION@
+Architecture: amd64
+Section: sound
+Priority: optional
+Maintainer: GenVirtual DJ contributors <noreply@genvirtual-dj.invalid>
+Homepage: https://github.com/ogen-technologies/GenVirtual-DJ
+Installed-Size: @SIZE@
+Depends: @DEPENDS@
+Description: Logiciel DJ à deux platines avec préécoute au casque
+ Mixez vos WAV, MP3 et FLAC au clavier, à la souris ou avec un contrôleur
+ MIDI. Calez deux morceaux au même tempo, préparez le suivant au casque
+ sur une sortie séparée et enregistrez le mix en WAV.
+ .
+ Deux exercices sont inclus pour essayer votre première transition.
+ Ouvrez GenVirtual DJ dans le menu Applications, puis choisissez Écouter.

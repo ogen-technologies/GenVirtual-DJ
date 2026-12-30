@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="212" viewBox="11 11 575 106">
+  <title>GenVirtual DJ</title>
+  <defs>
+    <linearGradient id="groove" x1=".2" y1="0" x2=".72" y2="1">
+      <stop stop-color="#009d8a"/>
+      <stop offset=".44" stop-color="#008da0"/>
+      <stop offset="1" stop-color="#1765cb"/>
+    </linearGradient>
+  </defs>
+  <g id="vinyl">
+    <path fill="url(#groove)" d="M85.45 22.12A48 48 0 1 0 110 64H83L73.48 81H86.72A30 30 0 1 1 76.66 37.82Z"/>
+    <path fill="#121e30" d="M96 21H116L97 55H77Z"/>
+    <path fill="#e48b18" fill-rule="evenodd" d="M50.5 64a11.5 11.5 0 1 0 23 0a11.5 11.5 0 1 0-23 0M58 64a4 4 0 1 0 8 0a4 4 0 1 0-8 0"/>
+  </g>
+  <g id="name" transform="translate(140 38.5)">
+    <g fill="#121e30" fill-rule="evenodd">
+      <path d="M47.6 22H25.7L21 30.5H37C35.6 37.2 30.8 41.4 24.1 41.4C15.9 41.4 10 35 10 26S16 10.6 24.3 10.6C29.5 10.6 33.2 12.6 36.3 16.8L44.2 11.6C39.8 4.8 33.3 1 24.2 1C10.7 1 0 11.8 0 26S10.4 51 24.1 51C38.2 51 47.6 41.2 47.6 26.3Z"/>
+      <path transform="translate(51)" d="M35.6 35.6H9.9C11 40.2 14.2 42.8 19.3 42.8Q25.2 42.8 29.1 38.6L34.5 44Q28.9 51 18.8 51C7.2 51 0 42.9 0 32.2C0 21.3 7.7 13.4 18.4 13.4C29.8 13.4 36 21.6 36 32.4Q36 34 35.6 35.6ZM10 28.7H26.3C25.9 24.4 22.8 21.4 18.3 21.4C14 21.4 11 24 10 28.7Z"/>
+      <path transform="translate(92)" d="M0 14.3H9.6V18.5C12 15.1 15.4 13.3 20.4 13.3C29.1 13.3 34.2 19.2 34.2 28.8V50H24.3V30C24.3 24.9 22.1 22.3 17.6 22.3Q9.9 22.3 9.9 31V50H0Z"/>
+      <path transform="translate(126.5)" d="M0 2H11.4L23.9 36.4L36.5 2H47.4L28.7 50H18.7Z"/>
+      <path transform="translate(180)" d="M0 14.3H10V50H0Z"/>
+      <circle cx="185" cy="5.6" r="5.6"/>
+      <path transform="translate(197)" d="M0 14.3H9.6V20.1C11.7 15.7 15 13.4 20.2 13.4H22V23.4H19.6Q10 23.4 10 34V50H0Z"/>
+      <path transform="translate(223)" d="M5 4H15V14.3H25V22.9H15V36.9Q15 41.8 19.6 41.8Q22 41.8 24.8 40.7V49.1Q21.7 50.8 17.1 50.8C9.4 50.8 5 46.5 5 38V22.9H0V14.3H5Z"/>
+      <path transform="translate(253)" d="M0 14.3H10V34.5Q10 42 16.8 42Q24.3 42 24.3 33V14.3H34.3V50H24.7V45.9C22.3 49.2 18.8 51 13.9 51Q0 51 0 35.5Z"/>
+      <path transform="translate(293)" d="M28.5 14.3H38V50H28.5V45.6Q24.4 51 17 51C7.1 51 0 43.1 0 32.2C0 21.5 7.3 13.3 17 13.3Q24.7 13.3 28.5 18.7ZM9.9 32.2C9.9 37.9 13.6 42.1 19 42.1S28.6 37.9 28.6 32.2S24.5 22.2 19 22.2S9.9 26.5 9.9 32.2Z"/>
+      <path transform="translate(338)" d="M0 1H10V50H0Z"/>
+    </g>
+    <g fill="#007e80" fill-rule="evenodd">
+      <path transform="translate(368)" d="M0 2H17.2C32.5 2 43.1 11.1 43.1 26S32.6 50 17.2 50H0ZM10.4 11.5V40.5H17.1C26.4 40.5 32.5 35 32.5 26S26.4 11.5 17.1 11.5Z"/>
+      <path transform="translate(413)" d="M21 2H31.5V33.5C31.5 44.6 25.3 51 14.9 51C7.9 51 2.9 48.6 0 43.8L6.7 36.9Q10.4 41.4 14.6 41.4Q21 41.4 21 33.5Z"/>
+    </g>
+  </g>
+</svg>

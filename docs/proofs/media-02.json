@@ -1,0 +1,279 @@
+{
+  "search": {
+    "firstUs": [
+      1357,
+      7288,
+      9507,
+      6358,
+      4739
+    ],
+    "warmUs": [
+      [
+        4410,
+        5846,
+        9640,
+        7321,
+        1139
+      ],
+      [
+        951,
+        7299,
+        9108,
+        6138,
+        4495
+      ],
+      [
+        4387,
+        6029,
+        9584,
+        7257,
+        1153
+      ],
+      [
+        928,
+        7673,
+        9351,
+        6303,
+        4505
+      ],
+      [
+        4539,
+        5997,
+        9113,
+        6990,
+        1102
+      ]
+    ],
+    "medianUs": 6029,
+    "p95Us": 9584,
+    "p99Us": 9640,
+    "maxUs": 9640
+  },
+  "wav": {
+    "firstUs": [
+      8953,
+      8927,
+      8885,
+      10892,
+      10922
+    ],
+    "warmUs": [
+      [
+        8792,
+        10918,
+        10918,
+        8848,
+        10870
+      ],
+      [
+        13050,
+        13073,
+        13049,
+        10857,
+        8827
+      ],
+      [
+        8855,
+        8827,
+        10823,
+        10908,
+        8845
+      ],
+      [
+        10915,
+        10930,
+        8834,
+        10913,
+        9236
+      ],
+      [
+        11263,
+        11680,
+        9694,
+        9152,
+        9126
+      ]
+    ],
+    "medianUs": 10857,
+    "p95Us": 13050,
+    "p99Us": 13073,
+    "maxUs": 13073
+  },
+  "deepSearchUs": {
+    "\"\" offset=49950": [
+      2983,
+      2863,
+      2981,
+      2671,
+      2864
+    ],
+    "\"tag:soirée\" offset=4950": [
+      10929,
+      10006,
+      10156,
+      10200,
+      9866
+    ]
+  },
+  "decodeObservations": [
+    "FLAC 946110 bytes, PCM 1082880000 bytes, first pass 497.881306ms, end seek 345.131956ms, bytes written 0",
+    "mp3 cold end seek 43.069946ms",
+    "flac cold end seek 43.628014ms"
+  ],
+  "oracle": {
+    "backend": "simulation",
+    "firstSignal": [
+      0,
+      null,
+      null,
+      24000
+    ],
+    "frames": 384000,
+    "headphones": [
+      3,
+      4
+    ],
+    "launchFrame": 24000,
+    "loop4Engine": 96000,
+    "loop4SourceB": 90000,
+    "master": [
+      1,
+      2
+    ],
+    "offsetInBlock": 64,
+    "peaks": [
+      0.03125,
+      0.0,
+      0.0,
+      0.03125
+    ],
+    "quantum": 128,
+    "requestedFrame": 23940,
+    "sampleRate": 48000,
+    "schema": 1,
+    "speedB": 0.9375,
+    "underruns": [
+      0,
+      0
+    ]
+  },
+  "sha256": {
+    "headphones.wav": "086c88f0ea44098d33243a7d59c1a8da299fbca40f1c1471043c2e08dffccd74",
+    "master.wav": "6a667d84bcf83449e4e000357e1f66ad044647b7018c31644b67b1f2b01ce9ee"
+  },
+  "tests": [
+    "catalog::tests::a_fifth_reader_waits_for_a_retired_pcm_and_can_be_cancelled",
+    "catalog::tests::cancelled_load_skips_media_and_query_ranges_include_the_demo",
+    "catalog::tests::failed_save_preserves_future_schema_and_complete_revision",
+    "catalog::tests::fallback_preserves_complete_revision",
+    "catalog::tests::foreign_manifests_and_non_local_playlist_entries_fail_closed",
+    "catalog::tests::frozen_queue_repeats_keep_their_immutable_version_on_both_decks_and_preview",
+    "catalog::tests::m3u_preview_is_read_only_until_confirmation_and_preserves_order",
+    "catalog::tests::older_sets_open_and_each_history_retains_repeats",
+    "catalog::tests::unavailable_library_uses_a_disposable_session",
+    "control::tests::distant_preview_seek_on_paged_pcm_keeps_both_performing_readers_warm",
+    "control::tests::edit_same_title_while_both_decks_play_without_publishing_to_either",
+    "control::tests::edits_survive_reopening_and_the_set_never_rearms",
+    "control::tests::freeze_order_duplicate_entries_and_immutable_preparation_after_restart",
+    "control::tests::indexed_wav_to_first_master_sample",
+    "control::tests::local_folder_and_manual_loop_during_master_capture",
+    "control::tests::preview_cancel_blocks_late_autoplay_and_reports_without_private_paths",
+    "control::tests::remove_one_occurrence_and_unlock_after_a_missing_list",
+    "jack::bench::callback_profiles",
+    "jack::diagnostic::tests::cycle_wraps_without_carrying_over_a_stale_epoch",
+    "jack::diagnostic::tests::loopback_is_calibrated_and_rejects_noise_or_leakage",
+    "jack::diagnostic::tests::returns_reject_duplicate_mono_and_late_bleed",
+    "jack::diagnostic::tests::timings_use_the_actual_quantum",
+    "jack::routing::tests::completion_and_ack_cannot_revalidate_after_repatch_or_stop",
+    "jack::tests::extra_phone_destination_forbids_disarmed_tones_but_preserves_live_master",
+    "jack::tests::four_buffers_use_the_real_callback_and_silence_on_failure",
+    "jack::tests::topology_and_permutation",
+    "midi::tests::accepts_only_explicit_hardware_and_well_formed_maps",
+    "midi::tests::catches_the_fader_again_after_port_loss_and_rejects_old_commands",
+    "midi::tests::center_detents_are_neutral_and_motion_bursts_leave_room_for_edges",
+    "midi::tests::generation_change_discards_old_press_and_scratch_expires",
+    "midi::tests::lights_follow_confirmed_state_and_finish_partial_messages",
+    "midi::tests::pressure_cancels_stale_gestures_and_stop_has_an_independent_path",
+    "midi::tests::raw_midi_stream_preserves_running_status_and_skips_unmapped_data",
+    "pitch::tests::native_stereo_pitch_stays_stable",
+    "pitch::tests::rejects_no_progress_and_invalid_speed_before_opening_library",
+    "pitch::tests::simulates_partial_retrieval_and_crops_padded_tail",
+    "record::tests::delayed_submission_cannot_enter_the_next_take",
+    "record::tests::exact_segment_boundaries_write_all_accepted_frames",
+    "record::tests::saturation_stops_recording_only",
+    "record::tests::tap_is_bit_exact_and_recovery_keeps_original",
+    "record::tests::writer_error_does_not_contaminate_the_next_take",
+    "keyboard_in_the_real_qt_window",
+    "same_master_with_b_on_phones_or_unavailable",
+    "command_on_fractional_beat_uses_the_current_rounded_frame",
+    "cue_ownership_is_per_origin_even_in_the_priority_mailboxes",
+    "discontinuous_reference_changes_cancel_without_late_launch",
+    "grid_change_cancels_admitted_launch",
+    "idle_requires_actual_engine_ack_retirement_gestures_fx_and_pending_work",
+    "last_frame_and_next_block_are_distinct_at_every_profile",
+    "load_generation_rechecked_after_fader_and_reconnection",
+    "no_rt_allocations_or_frees_during_adoption_dsp_and_control_pressure",
+    "nudge_ramp_triggers_on_the_actual_first_source_crossing",
+    "preview_disconnect_does_not_change_master",
+    "preview_plan_no_rt_drop_pressure_stop_and_headphone_loss",
+    "quantized_publication_and_gui_pause",
+    "queue_pressure_never_leaves_a_cue_or_pending_launch_active",
+    "ready_waits_for_matching_snapshot_even_when_the_telemetry_queue_is_full",
+    "restoring_three_plans_and_controls_together_never_starts_preview",
+    "stale_continuous_releases_do_not_cancel_the_new_owner",
+    "variable_grid_change_of_speed_and_three_timestamps_under_queue_pressure",
+    "tests::absolute_grid_keeps_rounded_boundaries_and_detects_overflow",
+    "tests::anchor_crossing_drives_tempo_phase_loop_jump_and_refuses_unapproved_sync",
+    "tests::audible_phase_never_teleports_and_scratch_plays_in_reverse",
+    "tests::changing_curve_and_fader_mid_ramp_protects_both_audible_decks",
+    "tests::correlated_center_is_limited_and_reports_reduction_in_db",
+    "tests::corrupt_samples_and_out_of_range_commands_do_not_poison_state",
+    "tests::cue_average_pre_fader_and_exact_endpoints",
+    "tests::cue_hold_release_and_play_takeover",
+    "tests::eq_at_unity_is_exact_and_all_bands_can_be_killed",
+    "tests::fx_tail_is_a_local_insert_and_never_bypasses_the_crossfader",
+    "tests::live_ramps_pause_stop_and_release_the_transport_without_advancing_it",
+    "tests::manual_in_out_preserves_fractional_frames_and_does_not_drift",
+    "tests::manual_out_refuses_unavailable_pages_without_moving_the_audible_head",
+    "tests::manual_points_require_valid_order_and_do_not_survive_cancellation_or_reload",
+    "tests::master_pcm_is_bit_exact_under_headphone_changes_even_with_ramps_and_fx",
+    "tests::missing_page_keeps_old_cursor_then_only_one_deck_drops_out_and_recovers_in_time",
+    "tests::mixed_rates_and_fractional_loop_keep_the_remainder_across_1000_turns",
+    "tests::oracle_preaccepted_command_at_offset_64_and_four_beat_loop",
+    "tests::paged_loop_refusal_preserves_active_range_and_releases_on_exit",
+    "tests::phase_lock_handles_either_reference_and_a_manual_nudge",
+    "tests::preparation_eof_and_underrun_restore_pfl_without_late_restarts",
+    "tests::preparation_is_a_private_cue_source_before_blend_and_returns_to_current_pfl",
+    "tests::preview_five_ms_fades_and_loss_leave_every_master_sample_unchanged",
+    "tests::quantization_in_a_loop_wraps_only_if_a_beat_can_be_reached",
+    "tests::recall_is_atomic_and_never_moves_the_playing_cursor",
+    "tests::saved_region_replaces_an_existing_loop_atomically_and_preserves_play_state",
+    "tests::sharp_curve_respects_exact_dead_zones_and_does_not_change_pfl",
+    "tests::slip_rejoins_ghost_and_hot_cues_use_source_frames",
+    "tests::variable_grid_has_one_boundary_at_each_anchor_and_only_approved_extrapolation",
+    "tests::variable_grid_refuses_degenerate_segments_bad_rates_and_unrepresentable_coordinates",
+    "analysis::tests::chroma_recognizes_reference_triads_and_rejects_a_single_frequency",
+    "analysis::tests::onset_fit_preserves_fractional_period_over_three_minutes",
+    "decode::stream::tests::a_stalled_pipe_can_be_cancelled_before_the_decoder_deadline",
+    "decode::stream::tests::ring_copy_spans_end_and_preserves_a_partial_final_page",
+    "decode::tests::cancel_before_open_keeps_native_paths_local",
+    "decode::tests::ffmpeg_flac_over_one_gib_of_pcm_stays_bounded",
+    "decode::tests::ffmpeg_window_seeks_match_linear_reference_and_reap_children",
+    "library::tests::migrate_a_live_wal_with_edits_undo_and_abandoned_branches",
+    "library::tests::search_fifty_thousand_tracks",
+    "tests::advanced_preparation_pins_survive_revert_reanalysis_and_reopen",
+    "tests::broken_wave_header_is_rejected_before_length_is_trusted",
+    "tests::diagnostic_oracles_keep_channels_beats_and_anchors",
+    "tests::edits_follow_track_identity_across_relocation_and_undo_after_reopen",
+    "tests::ffmpeg_round_trip_mp3_and_flac_and_reject_broken_input",
+    "tests::history_and_favorites_are_independent_paginated_views",
+    "tests::large_file_warms_and_random_seeks_read_the_right_page",
+    "tests::little_endian_24_bit_and_trailing_wave_metadata",
+    "tests::mono_silence_and_floating_point_validation",
+    "tests::native_paths_are_not_round_tripped_through_display_text",
+    "tests::ordered_entries_and_dynamic_filters_remain_distinct",
+    "tests::reject_foreign_database_without_applying_schema",
+    "tests::worker_cancellation_never_changes_a_track_or_its_edits"
+  ],
+  "repeatAfterFix": 40
+}

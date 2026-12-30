@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ogen_technologies.genvirtualdj</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>GenVirtual DJ</name>
+  <summary>Mix two tracks and preview the next one in your headphones</summary>
+  <summary xml:lang="fr">Mixez deux morceaux et préparez le suivant au casque</summary>
+  <developer id="io.github.ogen_technologies">
+    <name>OGEN</name>
+  </developer>
+  <description>
+    <p>Try your first transition with two built-in practice tracks or load your own WAV, MP3 and FLAC files. Drag a waveform to choose a starting point, then bring the second track in on the next beat or bar at the same tempo.</p>
+    <p xml:lang="fr">Essayez votre première transition avec les deux rythmes fournis ou ouvrez vos fichiers WAV, MP3 et FLAC. Glissez la forme d’onde pour choisir votre point de départ. Lancez le deuxième morceau au même tempo, sur le prochain temps ou la prochaine mesure.</p>
+    <p>Use a separate headphone output to preview a third track while both decks play. Save cue points, loops and playlists, then record your mix to WAV. Use your keyboard and mouse or connect a MIDI controller. The interface is in French.</p>
+    <p xml:lang="fr">Avec une sortie casque séparée, écoutez un troisième titre pendant que les deux platines jouent. Gardez vos repères, vos boucles et vos playlists, puis enregistrez le mix en WAV. Utilisez le clavier et la souris ou branchez un contrôleur MIDI.</p>
+  </description>
+  <url type="homepage">https://github.com/ogen-technologies/GenVirtual-DJ</url>
+  <url type="help">https://github.com/ogen-technologies/GenVirtual-DJ/blob/main/docs/UI.md</url>
+  <url type="bugtracker">https://github.com/ogen-technologies/GenVirtual-DJ/issues</url>
+  <launchable type="desktop-id">io.github.ogen_technologies.genvirtualdj.desktop</launchable>
+  <provides>
+    <binary>genvirtual-dj</binary>
+  </provides>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+    <category>Mixer</category>
+  </categories>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release type="development" version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>
